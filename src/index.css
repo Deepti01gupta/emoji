@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional subtle animation for page fade-in */
+body {
+  @apply transition-all duration-700 ease-in-out;
+  font-family: 'Inter', sans-serif;
+}
